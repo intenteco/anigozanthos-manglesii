@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-anigozanthos-manglesii",
+      "kind": "compile",
+      "source": "source/anigozanthos-manglesii.vibe",
+      "out": "dist/anigozanthos-manglesii.hmc"
+    }
+  ]
+}

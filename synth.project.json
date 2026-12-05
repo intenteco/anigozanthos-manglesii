@@ -1,0 +1,12 @@
+{
+  "schema": "synth.project/v2",
+  "name": "anigozanthos-manglesii",
+  "title": "Anigozanthos manglesii (Red and Green Kangaroo Paw)",
+  "did": "did:q42:taxon:anigozanthos_manglesii",
+  "work_packet": "ECO-WP-FLORA-05",
+  "manifest": "manifest.q42.yaml",
+  "main_source": "source/anigozanthos-manglesii.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "ontology": "ontology/taxon.n3",
+  "quality_profile": "production16"
+}

@@ -1,0 +1,21 @@
+# Anigozanthos manglesii — DCAT Distribution Manifest
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix qualia: <urn:qualia:taxon:> .
+@prefix member: <urn:qualia:member:anigozanthos-manglesii:> .
+
+qualia:anigozanthos_manglesii a dcat:Dataset ;
+    owl:sameAs <did:q42:taxon:anigozanthos_manglesii> ;
+    dct:title "Anigozanthos manglesii (Red and Green Kangaroo Paw) Hypermedia Dataset"@en ;
+    dct:publisher <https://github.com/intenteco> ;
+    dcat:landingPage <https://github.com/intenteco/anigozanthos-manglesii> ;
+    dcat:distribution member:hmc , member:manifold10d , member:pbr10d , member:substrateM64 , member:fieldEmf , member:taxonQ42 , member:indexQ42 .
+
+member:hmc a dcat:Distribution ; dcat:downloadURL <dist/anigozanthos-manglesii.hmc> ; dct:format "application/vnd.qualia.hmc" .
+member:manifold10d a dcat:Distribution ; dcat:downloadURL <dist/anigozanthos-manglesii.10d> ; dct:format "application/vnd.qualia.10d" .
+member:pbr10d a dcat:Distribution ; dcat:downloadURL <dist/anigozanthos-manglesii-pbr.10d> ; dct:format "application/vnd.qualia.10d" .
+member:substrateM64 a dcat:Distribution ; dcat:downloadURL <dist/anigozanthos-manglesii-substrate.m64> ; dct:format "application/vnd.qualia.m64" .
+member:fieldEmf a dcat:Distribution ; dcat:downloadURL <dist/anigozanthos-manglesii-field.emf> ; dct:format "application/vnd.qualia.emf" .
+member:taxonQ42 a dcat:Distribution ; dcat:downloadURL <dist/taxon.q42> ; dct:format "application/vnd.qualia.q42" .
+member:indexQ42 a dcat:Distribution ; dcat:downloadURL <dist/index.q42> ; dct:format "application/vnd.qualia.q42" .
