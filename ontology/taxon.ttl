@@ -21,7 +21,7 @@
 @prefix qualia: <urn:qualia:taxon:> .
 
 qualia:anigozanthos_manglesii a dwc:Taxon , rdfs:Class , dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:anigozanthos_manglesii> , <https://www.gbif.org/species/2865805> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:anigozanthos_manglesii> , <https://www.gbif.org/species/2865805> ;
     dct:identifier <urn:qualia:taxon:anigozanthos_manglesii> , <did:q42:taxon:anigozanthos_manglesii> ;
     rdfs:label "Red and Green Kangaroo Paw"@en , "Anigozanthos manglesii"@la ;
     dwc:kingdom "Plantae" ;

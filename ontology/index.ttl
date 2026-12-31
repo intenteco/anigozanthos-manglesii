@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:anigozanthos-manglesii:> .
 
 qualia:anigozanthos_manglesii a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:anigozanthos_manglesii> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:anigozanthos_manglesii> ;
     dct:title "Anigozanthos manglesii (Red and Green Kangaroo Paw) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dcat:landingPage <https://github.com/intenteco/anigozanthos-manglesii> ;

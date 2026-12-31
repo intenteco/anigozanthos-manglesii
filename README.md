@@ -15,7 +15,7 @@
 - **National Authority URI:** [`https://id.biodiversity.org.au/name/apni/73142`](https://id.biodiversity.org.au/name/apni/73142)
 - **Custodial Country:** Whadjuk Noongar Country
 - **Habitat & Ecological Role:** Sandy heathlands, banksia woodlands, and open coastal plain clearings.
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{flora.rs,taxon_bindings.rs}.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/{flora.rs,taxon_bindings.rs}.
 
 ## 2. Authored Anatomical Parts & Multi-Clip Kinetics (`106` parts, `121` morphism calls)
 

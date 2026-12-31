@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 504968,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\anigozanthos-manglesii-20261121-020305-37ebe7\\anigozanthos-manglesii.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/anigozanthos-manglesii-20261121-020305-37ebe7/anigozanthos-manglesii.10d",
     "sha256": "5c0ac09e7fbd93fae208864c70d545ab4c50a246a09d9cc90064a378db8fe733"
   },
   "textures": {
