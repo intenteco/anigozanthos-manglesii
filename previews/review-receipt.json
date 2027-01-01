@@ -1,24 +1,27 @@
 {
   "projection": {
+    "active_harmonic_order": 12,
     "bounds_max": [
-      0.48989999294281006,
-      1.0986000299453735,
-      0.4659000039100647
+      0.17373555898666382,
+      0.9058376550674438,
+      0.2260608673095703
     ],
     "bounds_min": [
-      -0.3474000096321106,
-      -0.35350000858306885,
-      -0.3366999924182892
+      -0.19743818044662476,
+      -0.28102293610572815,
+      -0.1947319060564041
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 2.6224350929260254,
+    "camera_distance": 1.8524929285049438,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.07124999165534973,
-      0.37255001068115234,
-      0.06460000574588776
+      -0.011851310729980469,
+      0.31240737438201904,
+      0.0156644806265831
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 34,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -41,76 +44,79 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 2.6224350929260254,
+    "requested_camera_distance": 1.8524929285049438,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 34552,
-    "vertex_count": 17546,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 3172,
+    "vertex_count": 1710,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 504968,
-    "path": "\\/?/<workspace>/synth\\target-prod\\runs/anigozanthos-manglesii-20261121-020305-37ebe7/anigozanthos-manglesii.10d",
-    "sha256": "5c0ac09e7fbd93fae208864c70d545ab4c50a246a09d9cc90064a378db8fe733"
+    "bytes": 527232,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\anigozanthos-manglesii\\subd\\export\\anigozanthos-manglesii-pbr.10d",
+    "sha256": "11736da7f460c1ec8ce86f283e08d0b6b5b6594a7471c6b315d84827d85af849"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 260055,
-      "camera_distance_applied": 2.6224350929260254,
-      "camera_distance_requested": 2.6224350929260254,
+      "bytes": 4747668,
+      "camera_distance_applied": 1.8524929285049438,
+      "camera_distance_requested": 1.8524929285049438,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.07124999165534973,
-        0.37255001068115234,
-        0.06460000574588776
+        -0.011851310729980469,
+        0.31240737438201904,
+        0.0156644806265831
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "ecea0c2d8cc0305210b8adc964d0728e7d444743f8ae9cc0187c707365b48fac",
+      "sha256": "33c4d47bfff8278d24bafe8f51057361175281092edc1f503fbe6b44928b9fc2",
       "width": 2048
     },
     {
-      "bytes": 255414,
-      "camera_distance_applied": 2.6224350929260254,
-      "camera_distance_requested": 2.6224350929260254,
+      "bytes": 4758329,
+      "camera_distance_applied": 1.8524929285049438,
+      "camera_distance_requested": 1.8524929285049438,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.07124999165534973,
-        0.37255001068115234,
-        0.06460000574588776
+        -0.011851310729980469,
+        0.31240737438201904,
+        0.0156644806265831
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "a9c3f4a9523b0c19bdd4cf982e053c8d090b1df4dab65e00080fd3d0f8caa145",
+      "sha256": "a44a0a649119e4a304a1835276739eed41e21e2fe14c5bc0125838f8c3c2bc02",
       "width": 2048
     },
     {
-      "bytes": 276896,
-      "camera_distance_applied": 2.6224350929260254,
-      "camera_distance_requested": 2.6224350929260254,
+      "bytes": 4766164,
+      "camera_distance_applied": 1.8524929285049438,
+      "camera_distance_requested": 1.8524929285049438,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.07124999165534973,
-        0.37255001068115234,
-        0.06460000574588776
+        -0.011851310729980469,
+        0.31240737438201904,
+        0.0156644806265831
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "32788bc206eb21eb014b556a269785b47262a43275ec6f52a28e0dd83030d528",
+      "sha256": "ad091e3abcb948863061f6f20905e6930b5c67e288b8977e3106f47bcfac30dc",
       "width": 2048
     }
   ]
