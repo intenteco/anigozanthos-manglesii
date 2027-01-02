@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 534144,
-    "path": "\\\\?\\C:\\github\\eco-intent\\anigozanthos-manglesii\\dist\\anigozanthos-manglesii-pbr.10d",
+    "path": "anigozanthos-manglesii/dist/anigozanthos-manglesii-pbr.10d",
     "sha256": "3f9b0abc603b77e98283bdc3593b2cc981002e1ecefb0d8f9390e3b0e3fb7874"
   },
   "textures": {
     "asset_key": "outputs/anigozanthos-manglesii-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\anigozanthos-manglesii\\dist\\anigozanthos-manglesii.hmc",
+    "hmc_path": "anigozanthos-manglesii/dist/anigozanthos-manglesii.hmc",
     "hmc_sha256": "87e6834b2c7108ea03c53d6090364e3488c1e809639393e90c52bc1de9ed0deb",
     "requested": 0,
     "resident": 0
